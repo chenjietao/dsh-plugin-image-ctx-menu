@@ -1,7 +1,7 @@
 {
   "name": "dsh-plugin-image-ctx-menu",
   "version": "0.1.2",
-  "description": "图片右键菜单：会话图片右键复制原图到剪贴板、另存为到本地",
+  "description": "Image context menu: right-click a conversation image to copy the original to the clipboard or save it locally",
   "keywords": [
     "dsh",
     "dsh-plugin",
